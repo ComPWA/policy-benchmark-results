@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795080613753,
+  "lastUpdate": 1795329471976,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2728,6 +2728,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.008899590827976984",
             "extra": "mean: 659.9222619999991 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "07733ff9ecec945cef2e56205f110b089b841f3c",
+          "message": "DX: drop PyYAML source-build workaround (#832)",
+          "timestamp": "2026-11-22T07:37:26+01:00",
+          "tree_id": "a2514857ed9b840cf1e8d51f00675117d557306c",
+          "url": "https://github.com/ComPWA/policy/commit/07733ff9ecec945cef2e56205f110b089b841f3c"
+        },
+        "date": 1795329471514,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.8908299841931595,
+            "unit": "iter/sec",
+            "range": "stddev: 0.008985661218632687",
+            "extra": "mean: 528.8682792000003 msec\nrounds: 5"
           }
         ]
       }
