@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795329471976,
+  "lastUpdate": 1795547188142,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2759,6 +2759,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.008985661218632687",
             "extra": "mean: 528.8682792000003 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "283fae57e821028d9ea3d4324c0344b33d0a29bb",
+          "message": "FEAT: add option to upload docs to Read the Docs (#836)",
+          "timestamp": "2026-11-24T20:05:58+01:00",
+          "tree_id": "8d5743031dff55354f6e4cc2fc7def732fa70adb",
+          "url": "https://github.com/ComPWA/policy/commit/283fae57e821028d9ea3d4324c0344b33d0a29bb"
+        },
+        "date": 1795547187692,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.6674190444901729,
+            "unit": "iter/sec",
+            "range": "stddev: 0.010700304034456503",
+            "extra": "mean: 599.7292662000021 msec\nrounds: 5"
           }
         ]
       }
