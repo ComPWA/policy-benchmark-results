@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795547188142,
+  "lastUpdate": 1796290838279,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2790,6 +2790,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.010700304034456503",
             "extra": "mean: 599.7292662000021 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6ccba12d8852ea5afd9cfb4a88150d888527ef64",
+          "message": "FIX: add nested lock directories to Dependabot (#838)",
+          "timestamp": "2026-12-03T10:40:02+01:00",
+          "tree_id": "32f2fd999b21803a510382f60c9979722282eae1",
+          "url": "https://github.com/ComPWA/policy/commit/6ccba12d8852ea5afd9cfb4a88150d888527ef64"
+        },
+        "date": 1796290837995,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.3608643163033716,
+            "unit": "iter/sec",
+            "range": "stddev: 0.018622885751115696",
+            "extra": "mean: 734.8271154000003 msec\nrounds: 5"
           }
         ]
       }
