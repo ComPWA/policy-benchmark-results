@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796368107516,
+  "lastUpdate": 1796374722897,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2852,6 +2852,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.012695798899432299",
             "extra": "mean: 589.4017499999961 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6f998120d8f384b36b96848e759490c640cb32e8",
+          "message": "MAINT: update GitHub runner labels (#841)",
+          "timestamp": "2026-12-04T09:58:16+01:00",
+          "tree_id": "7ca2665b67920bb4dc85466eb7be1f4bac172a38",
+          "url": "https://github.com/ComPWA/policy/commit/6f998120d8f384b36b96848e759490c640cb32e8"
+        },
+        "date": 1796374722517,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.7875594160349684,
+            "unit": "iter/sec",
+            "range": "stddev: 0.020325639812934265",
+            "extra": "mean: 559.4219644000005 msec\nrounds: 5"
           }
         ]
       }
