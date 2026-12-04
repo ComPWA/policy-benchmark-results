@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796290838279,
+  "lastUpdate": 1796368107516,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2821,6 +2821,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.018622885751115696",
             "extra": "mean: 734.8271154000003 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b16c2bf384c6003684a0c8aca3a514c794eeb8fd",
+          "message": "FIX: drop --locked from runner label workflow (#840)",
+          "timestamp": "2026-12-04T08:08:00+01:00",
+          "tree_id": "9ce467564c9e8ca7ebdcae4cc44e103b8486b3ea",
+          "url": "https://github.com/ComPWA/policy/commit/b16c2bf384c6003684a0c8aca3a514c794eeb8fd"
+        },
+        "date": 1796368107153,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.6966356139933527,
+            "unit": "iter/sec",
+            "range": "stddev: 0.012695798899432299",
+            "extra": "mean: 589.4017499999961 msec\nrounds: 5"
           }
         ]
       }
