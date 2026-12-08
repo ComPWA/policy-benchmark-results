@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796374722897,
+  "lastUpdate": 1796765353608,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2883,6 +2883,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.020325639812934265",
             "extra": "mean: 559.4219644000005 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1ff40b6d448677cec31794b1db92d8dd2e6afc56",
+          "message": "ENH: recommend GitHub Actions extension also with `--no-github-actions` (#843)",
+          "timestamp": "2026-12-08T22:28:49+01:00",
+          "tree_id": "6cfe060f2edd3bc87dc23ccb759ca53e30dea20f",
+          "url": "https://github.com/ComPWA/policy/commit/1ff40b6d448677cec31794b1db92d8dd2e6afc56"
+        },
+        "date": 1796765353421,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.544320432160833,
+            "unit": "iter/sec",
+            "range": "stddev: 0.008259214238666398",
+            "extra": "mean: 647.5340086000074 msec\nrounds: 5"
           }
         ]
       }
