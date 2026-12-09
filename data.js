@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796845799777,
+  "lastUpdate": 1796849169801,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2976,6 +2976,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.007384121204649481",
             "extra": "mean: 675.6840788000005 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1fb19e130315dcd4ea3e4396397698e84f9ea6c1",
+          "message": "BEHAVIOR: group README header badges (#850)\n\n* BEHAVIOR: group README header badges\n\n* ENH: insert new README badges into the header badge group",
+          "timestamp": "2026-12-09T21:45:39+01:00",
+          "tree_id": "725738dd1b2b2d73a9ee109c27d7ee139518a066",
+          "url": "https://github.com/ComPWA/policy/commit/1fb19e130315dcd4ea3e4396397698e84f9ea6c1"
+        },
+        "date": 1796849169329,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.6837814242262394,
+            "unit": "iter/sec",
+            "range": "stddev: 0.014169716308550788",
+            "extra": "mean: 593.9013138000007 msec\nrounds: 5"
           }
         ]
       }
