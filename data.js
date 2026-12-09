@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796844099327,
+  "lastUpdate": 1796845799777,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2945,6 +2945,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.004289566687540056",
             "extra": "mean: 457.32677820000447 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bf679760a67185ab6203780f7fe0dca09f88a1c2",
+          "message": "DX: remove Prettier, cSpell, pre-commit.ci badges (#847)\n\n* BREAK: rename badge_pattern to pattern in README badge helpers",
+          "timestamp": "2026-12-09T20:49:31+01:00",
+          "tree_id": "3a8d6898a20760db5d89791e6a493f35654a37c8",
+          "url": "https://github.com/ComPWA/policy/commit/bf679760a67185ab6203780f7fe0dca09f88a1c2"
+        },
+        "date": 1796845799572,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.479981594025387,
+            "unit": "iter/sec",
+            "range": "stddev: 0.007384121204649481",
+            "extra": "mean: 675.6840788000005 msec\nrounds: 5"
           }
         ]
       }
