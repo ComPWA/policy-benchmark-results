@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796765353608,
+  "lastUpdate": 1796844099327,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -2914,6 +2914,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.008259214238666398",
             "extra": "mean: 647.5340086000074 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9609f2487fdc091fcbf33d455acca0b02b8fd69f",
+          "message": "DX: show only CI status of main in README badge (#846)",
+          "timestamp": "2026-12-09T20:21:00+01:00",
+          "tree_id": "6a11c06155ff3b350b08513a290949c27e8754aa",
+          "url": "https://github.com/ComPWA/policy/commit/9609f2487fdc091fcbf33d455acca0b02b8fd69f"
+        },
+        "date": 1796844098902,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 2.1866202629461293,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004289566687540056",
+            "extra": "mean: 457.32677820000447 msec\nrounds: 5"
           }
         ]
       }
