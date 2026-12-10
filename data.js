@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796849169801,
+  "lastUpdate": 1796898707007,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3007,6 +3007,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.014169716308550788",
             "extra": "mean: 593.9013138000007 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a01c8c7d93f71fd0a73938f807303d73c17170e0",
+          "message": "BEHAVIOR: type-check PEP 723 scripts with uv (#852)\n\n* ENH: require ty>=1.0.0 for script type-checking",
+          "timestamp": "2026-12-10T11:31:09+01:00",
+          "tree_id": "b82e2897fa7ed435e585f30b771d0e9b55233a98",
+          "url": "https://github.com/ComPWA/policy/commit/a01c8c7d93f71fd0a73938f807303d73c17170e0"
+        },
+        "date": 1796898706534,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 2.129358236021746,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004051223865068981",
+            "extra": "mean: 469.62506500000103 msec\nrounds: 5"
           }
         ]
       }
