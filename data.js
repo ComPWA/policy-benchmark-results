@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796898707007,
+  "lastUpdate": 1797428241827,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3038,6 +3038,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.004051223865068981",
             "extra": "mean: 469.62506500000103 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "87244ae16acc8922cca05760092724813aa4728f",
+          "message": "FIX: migrate renamed Ruff rules in ignore lists (#855)\n\n* BEHAVIOR: require Ruff 0.17.7 or newer",
+          "timestamp": "2026-12-16T13:36:57Z",
+          "tree_id": "45defad3a08b4ee5c998b549ad69be35966c9fe0",
+          "url": "https://github.com/ComPWA/policy/commit/87244ae16acc8922cca05760092724813aa4728f"
+        },
+        "date": 1797428241441,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 2.129654601367917,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009672955342324232",
+            "extra": "mean: 469.55971139999946 msec\nrounds: 5"
           }
         ]
       }
