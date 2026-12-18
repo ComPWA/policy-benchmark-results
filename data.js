@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797600440838,
+  "lastUpdate": 1797606292901,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3131,6 +3131,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0457270526006193",
             "extra": "mean: 657.031760599999 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b32ca2c6b4a1d354fcc9bb4acd65ed7d5a192632",
+          "message": "FIX: use namespaced Release Drafter change variables (#860)\n\n* MAINT: move Release Drafter category labels under `when`",
+          "timestamp": "2026-12-18T16:04:22+01:00",
+          "tree_id": "b0d748849866efc353b8db06456746bac35dfbab",
+          "url": "https://github.com/ComPWA/policy/commit/b32ca2c6b4a1d354fcc9bb4acd65ed7d5a192632"
+        },
+        "date": 1797606292451,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.9363647712740821,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0050201383141860794",
+            "extra": "mean: 516.4316221999968 msec\nrounds: 5"
           }
         ]
       }
