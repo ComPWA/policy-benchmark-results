@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797428241827,
+  "lastUpdate": 1797599596611,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3069,6 +3069,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.009672955342324232",
             "extra": "mean: 469.55971139999946 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8418b307ab13a631667bf87c60b2a201c0d767e6",
+          "message": "ENH: keep glob patterns in Dependabot directories (#857)",
+          "timestamp": "2026-12-18T14:12:45+01:00",
+          "tree_id": "da0137814ff73f3539d97eb5f0f7c8b9f4263aea",
+          "url": "https://github.com/ComPWA/policy/commit/8418b307ab13a631667bf87c60b2a201c0d767e6"
+        },
+        "date": 1797599596127,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.8503672775135458,
+            "unit": "iter/sec",
+            "range": "stddev: 0.008610505485037766",
+            "extra": "mean: 540.433249199998 msec\nrounds: 5"
           }
         ]
       }
