@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797599596611,
+  "lastUpdate": 1797600440838,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3100,6 +3100,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.008610505485037766",
             "extra": "mean: 540.433249199998 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "84577985e380bda15030ab6ea2b26a6a82e5ac1d",
+          "message": "BEHAVIOR: remove Rewrap extension settings (#858)",
+          "timestamp": "2026-12-18T13:26:48Z",
+          "tree_id": "f959f40e707fce4160b6364d58ce106998a9066c",
+          "url": "https://github.com/ComPWA/policy/commit/84577985e380bda15030ab6ea2b26a6a82e5ac1d"
+        },
+        "date": 1797600440578,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.5219964390866034,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0457270526006193",
+            "extra": "mean: 657.031760599999 msec\nrounds: 5"
           }
         ]
       }
