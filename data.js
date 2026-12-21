@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797606292901,
+  "lastUpdate": 1797852360035,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3162,6 +3162,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0050201383141860794",
             "extra": "mean: 516.4316221999968 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0b4e530c5d18f258c76965bc3e369548a760ef84",
+          "message": "MAINT: upgrade lock files and GitHub Actions (#861)",
+          "timestamp": "2026-12-21T12:25:29+01:00",
+          "tree_id": "d36f6a66944d01e8047857248a637da17b830cc0",
+          "url": "https://github.com/ComPWA/policy/commit/0b4e530c5d18f258c76965bc3e369548a760ef84"
+        },
+        "date": 1797852359472,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.8079849461329933,
+            "unit": "iter/sec",
+            "range": "stddev: 0.021738581396020206",
+            "extra": "mean: 553.1019504000014 msec\nrounds: 5"
           }
         ]
       }
