@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797852360035,
+  "lastUpdate": 1797950575456,
   "repoUrl": "https://github.com/ComPWA/policy",
   "entries": {
     "ComPWA policy benchmark results": [
@@ -3193,6 +3193,37 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.021738581396020206",
             "extra": "mean: 553.1019504000014 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29308176+redeboer@users.noreply.github.com",
+            "name": "Remco de Boer",
+            "username": "redeboer"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c5533a017070b6f5b83ff341c01f314cd89f9ab0",
+          "message": "FIX: skip Git-ignored directories in Ruff config (#863)",
+          "timestamp": "2026-12-22T15:42:24+01:00",
+          "tree_id": "274d96bb8c369f589b522541b4188632c0ebd646",
+          "url": "https://github.com/ComPWA/policy/commit/c5533a017070b6f5b83ff341c01f314cd89f9ab0"
+        },
+        "date": 1797950575232,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_check_dev_files.py::test_check_dev_files",
+            "value": 1.493312499975343,
+            "unit": "iter/sec",
+            "range": "stddev: 0.018237603315315133",
+            "extra": "mean: 669.6521993999994 msec\nrounds: 5"
           }
         ]
       }
